@@ -1,1 +1,1 @@
-<script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML"> </script><a href="http://www.codecogs.com/eqnedit.php?latex=^{}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?^{}" title="^{}" /></a>
+<script type="text/javascript" async src="https://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-MML-AM_CHTML"> </script><a href="http://www.codecogs.com/eqnedit.php?latex=b^{x}" target="_blank"><img src="http://latex.codecogs.com/gif.latex?b^{x}" title="b^{x}" /></a>
